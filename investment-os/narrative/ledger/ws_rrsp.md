@@ -5,7 +5,7 @@ person: jatan
 status: active
 opened: null
 last_synced_at: 2026-07-13T20:30:00Z
-sources_used: [wealthsimple]
+sources_used: [wealthsimple, gmail]
 executions:
   - id: "manual:c8a5316463ec"
     date: 2025-02-10
@@ -2408,6 +2408,40 @@ executions:
     source: wealthsimple
     imported_at: "2026-07-13T20:30:00Z"
     notes: "BigBear.ai Holdings Inc. Limit buy filled 00:09 EDT. Source: Wealthsimple activity export."
+  - id: "manual:84cc736de256"
+    date: 2026-12-21
+    action: dividend
+    instrument: cdr
+    symbol: GOOG
+    quantity: 1.76
+    price: null
+    currency: CAD
+    fees: 0
+    net_cash: 1.76
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) cash dividend, set to auto-reinvest. Source: Wealthsimple dividend email."
+  - id: "manual:ab03b2f7ca24"
+    date: 2026-12-21
+    action: buy
+    instrument: cdr
+    symbol: GOOG
+    quantity: 0.0389
+    price: 45.2296
+    currency: CAD
+    fees: 0
+    net_cash: -1.76
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) dividend reinvestment, fractional buy filled 12:06 EST. Email account label: RRSP. Source: Wealthsimple order-filled email."
 ---
 
 # Ws Rrsp — execution ledger
