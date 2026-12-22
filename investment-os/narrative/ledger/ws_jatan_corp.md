@@ -1197,6 +1197,40 @@ executions:
     source: wealthsimple
     imported_at: "2026-07-10T00:00:00Z"
     notes: "CDR (CAD-hedged fractional receipt), distinct from the US-listed shares. Source: Wealthsimple activity export."
+  - id: "manual:a216a77ca70c"
+    date: 2026-12-21
+    action: dividend
+    instrument: cdr
+    symbol: GOOG
+    quantity: 8.64
+    price: null
+    currency: CAD
+    fees: 0
+    net_cash: 8.64
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) cash dividend, set to auto-reinvest. Source: Wealthsimple dividend email."
+  - id: "manual:48ac474e8986"
+    date: 2026-12-21
+    action: buy
+    instrument: cdr
+    symbol: GOOG
+    quantity: 0.191
+    price: 45.2296
+    currency: CAD
+    fees: 0
+    net_cash: -8.64
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) dividend reinvestment, fractional buy filled 12:06 EST. Email account label: Margin; matched to corporate investing by the equal dividend email. Source: Wealthsimple order-filled email."
 ---
 
 # Ws Jatan Corp — execution ledger
