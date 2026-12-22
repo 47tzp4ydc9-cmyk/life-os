@@ -1350,6 +1350,40 @@ executions:
     source: wealthsimple
     imported_at: "2026-06-28T00:00:00Z"
     notes: Vertiv CDR (CAD Hedged)
+  - id: "manual:29aa09942099"
+    date: 2026-12-21
+    action: dividend
+    instrument: cdr
+    symbol: GOOG
+    quantity: 1.49
+    price: null
+    currency: CAD
+    fees: 0
+    net_cash: 1.49
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) cash dividend, set to auto-reinvest. Source: Wealthsimple dividend email."
+  - id: "manual:6449302b567a"
+    date: 2026-12-21
+    action: buy
+    instrument: cdr
+    symbol: GOOG
+    quantity: 0.0329
+    price: 45.2296
+    currency: CAD
+    fees: 0
+    net_cash: -1.49
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-22T06:07:35Z"
+    notes: "Alphabet CDR (CAD Hedged) dividend reinvestment, fractional buy filled 12:06 EST. Email account label: TFSA, sent to janisha. Source: Wealthsimple order-filled email."
 ---
 
 # Ws Janisha Tfsa — execution ledger
