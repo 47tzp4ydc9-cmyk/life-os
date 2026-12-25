@@ -1350,6 +1350,74 @@ executions:
     source: wealthsimple
     imported_at: "2026-06-28T00:00:00Z"
     notes: Vertiv CDR (CAD Hedged)
+  - id: "manual:bd8adb141b61"
+    date: 2026-12-24
+    action: dividend
+    instrument: cdr
+    symbol: VRT
+    quantity: 0.23
+    price: null
+    currency: CAD
+    fees: 0
+    net_cash: 0.23
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-25T06:07:53Z"
+    notes: "Vertiv CDR (CAD Hedged) cash dividend, set to auto-reinvest. One of two VRT dividend emails that day (0.23 and 1.03). Source: Wealthsimple dividend email."
+  - id: "manual:5057ad351e66"
+    date: 2026-12-24
+    action: dividend
+    instrument: cdr
+    symbol: VRT
+    quantity: 1.03
+    price: null
+    currency: CAD
+    fees: 0
+    net_cash: 1.03
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-25T06:07:53Z"
+    notes: "Vertiv CDR (CAD Hedged) cash dividend, set to auto-reinvest. One of two VRT dividend emails that day (0.23 and 1.03). Source: Wealthsimple dividend email."
+  - id: "manual:25183d52ec72"
+    date: 2026-12-24
+    action: buy
+    instrument: cdr
+    symbol: VRT
+    quantity: 0.0166
+    price: 13.82
+    currency: CAD
+    fees: 0
+    net_cash: -0.23
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-25T06:07:53Z"
+    notes: "Vertiv CDR (CAD Hedged) dividend reinvestment, fractional buy filled 12:03 EST. Email account label: TFSA, sent to janisha. Source: Wealthsimple order-filled email."
+  - id: "manual:8a11000f66c2"
+    date: 2026-12-24
+    action: buy
+    instrument: cdr
+    symbol: VRT
+    quantity: 0.0745
+    price: 13.82
+    currency: CAD
+    fees: 0
+    net_cash: -1.03
+    broker_order_ref: null
+    fill_ref: null
+    related_id: null
+    decision_ref: null
+    source: gmail
+    imported_at: "2026-12-25T06:07:53Z"
+    notes: "Vertiv CDR (CAD Hedged) dividend reinvestment, fractional buy filled 12:03 EST. Email account label: TFSA, sent to janisha. Source: Wealthsimple order-filled email."
 ---
 
 # Ws Janisha Tfsa — execution ledger
